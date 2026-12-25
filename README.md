@@ -1,24 +1,28 @@
-# Scientific LLM evaluation
+# Scientific AI evaluation
 
-**Can a grading rule detect claims that exceed the evidence?**
+**Can a retrieval system point to the right figure?**
 
-On ten scripted audit cases, the midpoint baseline accepted **four invalid claims**. The stricter grader rejected all seven invalid claims and accepted all three valid ones. This measures the rubric implementation only. No model was queried.
+The baseline matched **seven of eight** questions and abstained on motor coordination. Figure 8 lists the rotarod test, but the query shares no terms with the indexed summary.
 
-![Can a grading rule detect claims that exceed the evidence? Synthetic demonstration.](figure.png)
+![Can a retrieval system point to the right figure?](figure.png)
 
-## Approach
+[Notebook](walkthrough.ipynb) · [Analysis](analysis.py) · [Tests](test_analysis.py) · [Input](data.csv) · [Results](results.csv)
 
-Each fixture pairs an interval for a difference with a structured claim. Check bound order, direction, whether the interval touches zero and whether the design supports the causal wording. Compare with a baseline that only examines the midpoint. Inspect individual failure reasons.
+## Study Data
 
-[Executed notebook](walkthrough.ipynb) · [Analysis code](analysis.py) · [Tests](test_analysis.py) · [Input](data.csv) · [Output](results.csv)
+Singh, Tiwari, Sharma & Shukla (2026), [Astrocytic mitochondria restore neuronal bioenergetics and function in Parkinson disease models](https://doi.org/10.1016/j.isci.2026.118138), *iScience* 29, 118138. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I used the eight published figure legends to create short evidence summaries and one evaluation question per figure. The reference column identifies the source figure.
 
-## Data and assumptions
+## Method
 
-Twenty authored rows. lo and hi bound a difference. claim uses increase, decrease, uncertain or no effect. causal requests causal wording. expected is the reference decision, excluded from the grader. Results include accepted, baseline and a reason code.
+Fit TF-IDF on evidence summaries only. Retrieve the figure with the highest cosine similarity for each question. Abstain on ties or zero overlap. Use the omitted synonym as a test case for a future semantic retriever.
 
-## Reproduce the example
+## Interpretation
 
-Use Python 3.12 in a virtual environment. Run these commands from the repository root. The script regenerates the example from its source and overwrites the two CSV files and chart.
+The questions and summaries were authored together. This tests citation retrieval on one article. It does not measure an LLM’s accuracy or validate generated answers.
+
+## Reproduce the analysis
+
+Use Python 3.12 in a virtual environment from the repository root. The included data are sufficient to regenerate results.csv and figure.png.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -26,12 +30,8 @@ python analysis.py
 python -m pytest -q test_analysis.py
 ```
 
-The notebook uses the same functions. Open it with a Jupyter client using that environment. Small numerical differences can occur across platforms.
-
-## Interpretation limits
-
-The audit fixtures rescale the same ten scenarios. They check invariance rather than generalization. Free-text extraction, effect size relevance and trial quality are outside this rubric. Randomization alone does not establish causality in real research.
+The executed notebook uses the same analysis. Small numerical differences can occur across platforms.
 
 ---
 
-[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio example using synthetic data. No employer, patient or proprietary records.
+[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio analysis of published material.

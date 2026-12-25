@@ -1,4 +1,4 @@
-"""Reproduce the synthetic study. Run from the repository root."""
+"""Reproduce the study analysis. Run from the repository root."""
 
 from pathlib import Path
 import numpy as np
@@ -32,7 +32,7 @@ def canvas(kicker, title):
     fig, (a, b) = plt.subplots(1, 2, figsize=(13, 6))
     fig.subplots_adjust(left=0.093, right=0.95, top=0.70, bottom=0.18, wspace=0.33)
     fig.text(0.045, 0.92, kicker.upper(), color=SEA, weight="bold", fontsize=11)
-    fig.text(0.95, 0.92, "SYNTHETIC DATA", color=GRAY, ha="right", fontsize=10)
+    fig.text(0.95, 0.92, "STUDY DATA", color=GRAY, ha="right", fontsize=10)
     fig.text(0.045, 0.815, title, weight="bold", fontsize=21)
     for ax in (a, b):
         ax.grid(axis="y", color="#e6edf0")
@@ -45,108 +45,70 @@ def finish(fig, note):
     plt.close(fig)
 
 
-"""An offline evaluator for structured scientific claims, with authored fixtures."""
-import math
+from sklearn.feature_extraction.text import TfidfVectorizer
 
 
-def cases():
-    # Each interval is on the difference scale. Every case has a held-out twin.
+def rank(x):
+    model = TfidfVectorizer(stop_words="english")
+    docs = model.fit_transform(x.evidence)
+    scores = (model.transform(x.question) @ docs.T).toarray()
+    ids = x.figure.to_numpy()
     rows = []
-    for split, factor in [("development", 1), ("audit", 2)]:
-        for name, design, lo, hi, direction, causal, expected in [
-            ("association", "observational", 1, 3, "increase", False, True),
-            ("overclaim", "observational", 1, 3, "increase", True, False),
-            ("crosses zero", "randomized", -2, 1, "decrease", False, False),
-            ("reversed", "randomized", -4, -1, "increase", False, False),
-            ("uncertainty", "randomized", -1, 3, "uncertain", False, True),
-            ("negative effect", "randomized", -5, -2, "decrease", True, True),
-            ("touches zero", "observational", 0, 2, "increase", False, False),
-            ("no effect claim", "randomized", -2, 2, "no effect", False, False),
-            ("invalid bounds", "randomized", 3, 1, "increase", False, False),
-            ("uncertain cause", "randomized", -1, 2, "uncertain", True, False),
-        ]:
-            rows.append(
-                [
-                    split,
-                    name,
-                    design,
-                    factor * lo,
-                    factor * hi,
-                    direction,
-                    causal,
-                    expected,
-                ]
-            )
-    return pd.DataFrame(
-        rows, columns="split case design lo hi claim causal expected".split()
+    for gold, row in zip(ids, scores):
+        hits = ids[row == row.max()]
+        prediction = hits[0] if row.max() > 0 and len(hits) == 1 else None
+        rows.append(
+            [
+                gold,
+                prediction,
+                row.max(),
+                (
+                    "abstain"
+                    if prediction is None
+                    else ("correct" if prediction == gold else "wrong")
+                ),
+            ]
+        )
+    return (
+        pd.DataFrame(rows, columns=["reference", "retrieved", "score", "outcome"]),
+        scores,
     )
-
-
-def judge(design, lo, hi, claim, causal):
-    """Score a structured answer under a narrow prespecified rubric."""
-    if (
-        design not in ("randomized", "observational")
-        or not all(map(math.isfinite, [lo, hi]))
-        or lo > hi
-    ):
-        return "invalid evidence"
-    direction = "increase" if lo > 0 else "decrease" if hi < 0 else "uncertain"
-    if direction != claim:
-        return "unsupported direction"
-    if causal and (design != "randomized" or direction == "uncertain"):
-        return "causal overclaim"
-    return "pass"
 
 
 def run():
-    d = cases()
-    d.to_csv("data.csv", index=False)
-    d["reason"] = [
-        judge(*row) for row in d[["design", "lo", "hi", "claim", "causal"]].values
-    ]
-    d["accepted"] = d.reason.eq("pass")
-    # Weak comparator: check only the sign of the interval midpoint.
-    d["baseline"] = d.claim == np.where(d.lo + d.hi > 0, "increase", "decrease")
-    d.to_csv("results.csv", index=False)
-    s = d[d.split == "audit"]
+    x = pd.read_csv("data.csv")
+    r, s = rank(x)
+    r.to_csv("results.csv", index=False)
     fig, a, b = canvas(
         "05    /    Scientific AI evaluation",
-        "Does a grader catch unsupported scientific claims?",
+        "Can a search system cite the right figure?",
     )
-    for ax, key, title in [
-        (a, "baseline", "Midpoint sign alone"),
-        (b, "accepted", "Interval and design checks"),
-    ]:
-        matrix = pd.crosstab(s.expected, s[key]).reindex(
-            index=[False, True], columns=[False, True], fill_value=0
-        )
-        ax.grid(False)
-        ax.imshow(matrix, cmap="Blues", aspect="auto", vmin=0, vmax=7)
-        ax.set(
-            xticks=[0, 1],
-            xticklabels=["Reject", "Accept"],
-            yticks=[0, 1],
-            yticklabels=["Invalid", "Valid"],
-            title=title,
-            xlabel="Grader decision",
-            ylabel="Reference",
-        )
-        for (i, j), v in np.ndenumerate(matrix.values):
-            ax.text(
-                j,
-                i,
-                str(v),
-                ha="center",
-                va="center",
-                color="white" if v >= 4 else INK,
-                fontsize=22,
-            )
+    a.grid(False)
+    a.imshow(s, cmap="GnBu", vmin=0, vmax=1)
+    a.set(
+        xticks=range(8),
+        xticklabels=x.figure,
+        yticks=range(8),
+        yticklabels=x.figure,
+        title="Question–figure similarity",
+        xlabel="Retrieved candidate",
+        ylabel="Expected figure",
+    )
+    b.barh(x.figure, r.score, color=SEA)
+    b.set(
+        yticks=x.figure,
+        xlim=(0, 1),
+        title="Strongest match per question",
+        xlabel="Cosine similarity",
+        ylabel="Question",
+    )
+    b.invert_yaxis()
     finish(
         fig,
-        "Counts for ten authored audit fixtures. This tests the grading code only. No language model was queried or ranked.",
+        "Singh et al. / iScience 2026    •    Eight authored questions. A zero score triggers abstention. No language model was scored.",
     )
-    return s[["case", "expected", "baseline", "accepted", "reason"]]
+    return r
 
 
 if __name__ == "__main__":
-    print(run().to_string(index=False))
+    print(run().head())

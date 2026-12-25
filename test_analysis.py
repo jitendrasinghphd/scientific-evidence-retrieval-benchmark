@@ -1,17 +1,21 @@
+import pytest
 from analysis import *
 
-
-def test_fixtures():
-    for r in cases().itertuples():
-        assert (judge(r.design, r.lo, r.hi, r.claim, r.causal) == "pass") == r.expected
+x = pd.read_csv("data.csv")
+r = pd.read_csv("results.csv")
 
 
-def test_boundary():
-    assert judge("randomized", -1, 0, "uncertain", False) == "pass"
-    assert judge("randomized", np.nan, 1, "uncertain", False) == "invalid evidence"
+def test_0():
+    assert rank(x)[0].outcome.value_counts().to_dict() == {"correct": 7, "abstain": 1}
 
 
-def test_direction_symmetry():
-    for k in [0.01, 1, 100]:
-        assert judge("observational", -2 * k, -k, "decrease", False) == "pass"
-        assert judge("observational", k, 2 * k, "increase", True) == "causal overclaim"
+def test_1():
+    z = x.copy()
+    z.question = "zxxyy"
+    assert rank(z)[0].outcome.eq("abstain").all()
+
+
+def test_2():
+    z = x.copy()
+    z.loc[1, "evidence"] = x.evidence[0]
+    assert rank(z)[0].outcome[0] == "abstain"
