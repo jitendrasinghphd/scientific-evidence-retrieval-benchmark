@@ -1,4 +1,4 @@
-# Scientific AI evaluation
+# Scientific Evidence Retrieval Benchmark
 
 **Can a retrieval system point to the right figure?**
 
