@@ -1,0 +1,21 @@
+split,case,design,lo,hi,claim,causal,expected
+development,association,observational,1,3,increase,False,True
+development,overclaim,observational,1,3,increase,True,False
+development,crosses zero,randomized,-2,1,decrease,False,False
+development,reversed,randomized,-4,-1,increase,False,False
+development,uncertainty,randomized,-1,3,uncertain,False,True
+development,negative effect,randomized,-5,-2,decrease,True,True
+development,touches zero,observational,0,2,increase,False,False
+development,no effect claim,randomized,-2,2,no effect,False,False
+development,invalid bounds,randomized,3,1,increase,False,False
+development,uncertain cause,randomized,-1,2,uncertain,True,False
+audit,association,observational,2,6,increase,False,True
+audit,overclaim,observational,2,6,increase,True,False
+audit,crosses zero,randomized,-4,2,decrease,False,False
+audit,reversed,randomized,-8,-2,increase,False,False
+audit,uncertainty,randomized,-2,6,uncertain,False,True
+audit,negative effect,randomized,-10,-4,decrease,True,True
+audit,touches zero,observational,0,4,increase,False,False
+audit,no effect claim,randomized,-4,4,no effect,False,False
+audit,invalid bounds,randomized,6,2,increase,False,False
+audit,uncertain cause,randomized,-2,4,uncertain,True,False
