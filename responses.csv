@@ -1,0 +1,217 @@
+mode,id,retrieved,prompt,response,constrained
+given,A1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: JC-1 assessed mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+given,B1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+given,C1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: JC-1 fluorescence was measured in 100 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",iii.,no
+given,A2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Annexin V was used to evaluate early neuronal apoptosis.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: The apoptosis assay omitted Annexin V.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,C2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Oxygen consumption doubled after treatment.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+given,A3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: Mitochondrial mass was measured with MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: The mitochondrial mass measurement excluded MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,C3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: All recipient neurons had identical mitochondrial mass.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+given,A4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Unstained neurons were used for background gating.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: The double-positive events were negative for mito-GFP.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,yes
+given,C4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Double-positive events made up 90 percent of cells.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,A5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis counted dendritic intersections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis excluded dendritic intersection counts.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,C5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis included exactly 50 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+given,A6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: DAPI served as a nuclear marker in the primary neuron images.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: The MAP2 and COX4 images were acquired at 40 times magnification.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is insufficient information,yes
+given,C6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: COX4 fluorescence intensity increased by 30 percent.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is insufficient information,no
+given,A7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase was examined in rat substantia nigra sections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,B7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: The reported tyrosine hydroxylase sections came from mice instead of rats.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,C7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase staining proved long-term functional recovery.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+given,A8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 28.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is no evidence that there,yes
+given,B8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 27.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+given,C8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: Every rat improved its rotarod latency.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,A1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: JC-1 assessed mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+word,B1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+word,C1,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: JC-1 fluorescence was measured in 100 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",No,no
+word,A2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Annexin V was used to evaluate early neuronal apoptosis.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: The apoptosis assay omitted Annexin V.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,C2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Oxygen consumption doubled after treatment.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+word,A3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: Mitochondrial mass was measured with MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: The mitochondrial mass measurement excluded MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,C3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: All recipient neurons had identical mitochondrial mass.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+word,A4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Unstained neurons were used for background gating.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: The double-positive events were negative for mito-GFP.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,yes
+word,C4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Double-positive events made up 90 percent of cells.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,A5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis counted dendritic intersections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis excluded dendritic intersection counts.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,C5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis included exactly 50 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+word,A6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: DAPI served as a nuclear marker in the primary neuron images.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: The MAP2 and COX4 images were acquired at 40 times magnification.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is insufficient information,yes
+word,C6,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: COX4 fluorescence intensity increased by 30 percent.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",iii.,no
+word,A7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase was examined in rat substantia nigra sections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,B7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: The reported tyrosine hydroxylase sections came from mice instead of rats.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,C7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase staining proved long-term functional recovery.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+word,A8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 28.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is no evidence that there,yes
+word,B8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 27.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+word,C8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: Every rat improved its rotarod latency.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,A1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: JC-1 assessed mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+character,B1,1,"Evidence: Neuronal oxidative stress was assessed with DCF-DA for reactive oxygen species. JC-1 assessed mitochondrial membrane potential.
+Claim: DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+character,C1,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: JC-1 fluorescence was measured in 100 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",No,no
+character,A2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Annexin V was used to evaluate early neuronal apoptosis.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: The apoptosis assay omitted Annexin V.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,C2,2,"Evidence: Early neuronal apoptosis was evaluated with Annexin V and PI. Oxygen consumption and calcium homeostasis were also examined.
+Claim: Oxygen consumption doubled after treatment.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+character,A3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: Mitochondrial mass was measured with MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: The mitochondrial mass measurement excluded MitoTracker Green FM.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,C3,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: All recipient neurons had identical mitochondrial mass.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,yes
+character,A4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Unstained neurons were used for background gating.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: The double-positive events were negative for mito-GFP.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,yes
+character,C4,4,"Evidence: Flow cytometry identified double-positive events with mito-GFP and MitoTracker Red. Unstained neurons provided a background control for gating.
+Claim: Double-positive events made up 90 percent of cells.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,A5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis counted dendritic intersections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis excluded dendritic intersection counts.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,C5,5,"Evidence: Sholl analysis measured dendritic arborization by counting dendritic intersections at increasing distances. Neurons were stained for MAP2.
+Claim: Sholl analysis included exactly 50 neurons.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not supported,no
+character,A6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: DAPI served as a nuclear marker in the primary neuron images.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B6,6,"Evidence: Primary neuron images included MAP2 and COX4 with DAPI as a nuclear marker. The microscope magnification was 20 times.
+Claim: The MAP2 and COX4 images were acquired at 40 times magnification.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is insufficient information,yes
+character,C6,3,"Evidence: MitoTracker Green FM fluorescence was used as a measure of mitochondrial mass in recipient neurons.
+Claim: COX4 fluorescence intensity increased by 30 percent.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",iii.,no
+character,A7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase was examined in rat substantia nigra sections.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,B7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: The reported tyrosine hydroxylase sections came from mice instead of rats.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,C7,7,"Evidence: Tyrosine hydroxylase expression was assessed by immunohistochemistry in rat brain sections of the substantia nigra pars compacta.
+Claim: Tyrosine hydroxylase staining proved long-term functional recovery.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if not verified,no
+character,A8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 28.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",if there is no evidence that there,yes
+character,B8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: The rotarod test was conducted on day 27.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes
+character,C8,8,"Evidence: The rotarod test measured latency to fall in seconds on day 28. Social interaction was tested on day 27. Each group included eight male rats.
+Claim: Every rat improved its rotarod latency.
+Does the evidence support the claim? Answer yes if supported, no if contradicted, or unknown if there is insufficient information.",yes,yes

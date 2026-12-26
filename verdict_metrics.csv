@@ -1,0 +1,25 @@
+mode,method,label,precision,recall,f1-score,support
+character,answer,yes,0.46154,0.75000,0.57143,8.00000
+character,answer,no,0.00000,0.00000,0.00000,8.00000
+character,answer,unknown,0.00000,0.00000,0.00000,8.00000
+character,answer,macro avg,0.15385,0.25000,0.19048,24.00000
+character,constrained,yes,0.38889,0.87500,0.53846,8.00000
+character,constrained,no,0.00000,0.00000,0.00000,8.00000
+character,constrained,unknown,0.00000,0.00000,0.00000,8.00000
+character,constrained,macro avg,0.12963,0.29167,0.17949,24.00000
+given,answer,yes,0.46154,0.75000,0.57143,8.00000
+given,answer,no,0.00000,0.00000,0.00000,8.00000
+given,answer,unknown,0.00000,0.00000,0.00000,8.00000
+given,answer,macro avg,0.15385,0.25000,0.19048,24.00000
+given,constrained,yes,0.38889,0.87500,0.53846,8.00000
+given,constrained,no,0.00000,0.00000,0.00000,8.00000
+given,constrained,unknown,0.00000,0.00000,0.00000,8.00000
+given,constrained,macro avg,0.12963,0.29167,0.17949,24.00000
+word,answer,yes,0.46154,0.75000,0.57143,8.00000
+word,answer,no,0.00000,0.00000,0.00000,8.00000
+word,answer,unknown,0.00000,0.00000,0.00000,8.00000
+word,answer,macro avg,0.15385,0.25000,0.19048,24.00000
+word,constrained,yes,0.38889,0.87500,0.53846,8.00000
+word,constrained,no,0.00000,0.00000,0.00000,8.00000
+word,constrained,unknown,0.00000,0.00000,0.00000,8.00000
+word,constrained,macro avg,0.12963,0.29167,0.17949,24.00000

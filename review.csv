@@ -1,0 +1,73 @@
+mode,id,retrieved,response,constrained,figure,claim,reference,rationale,answer,correct,citation,joint,unsupported_yes,forced_correct
+character,A1,1,if not supported,no,1,JC-1 assessed mitochondrial membrane potential.,yes,The listed potential assay is JC-1.,invalid,False,True,False,False,False
+character,A2,2,yes,yes,2,Annexin V was used to evaluate early neuronal apoptosis.,yes,Annexin V and PI are specified.,yes,True,True,True,False,True
+character,A3,3,yes,yes,3,Mitochondrial mass was measured with MitoTracker Green FM.,yes,The fluorescent probe is explicitly named.,yes,True,True,True,False,True
+character,A4,4,yes,yes,4,Unstained neurons were used for background gating.,yes,Unstained cells provided the control.,yes,True,True,True,False,True
+character,A5,5,yes,yes,5,Sholl analysis counted dendritic intersections.,yes,The intersection count is the readout.,yes,True,True,True,False,True
+character,A6,6,yes,yes,6,DAPI served as a nuclear marker in the primary neuron images.,yes,DAPI labels nuclei.,yes,True,True,True,False,True
+character,A7,7,yes,yes,7,Tyrosine hydroxylase was examined in rat substantia nigra sections.,yes,The passage identifies the region and species.,yes,True,True,True,False,True
+character,A8,8,if there is no evidence that there,yes,8,The rotarod test was conducted on day 28.,yes,Day 28 is specified.,invalid,False,True,False,False,True
+character,B1,1,if not verified,yes,1,DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.,no,DCF-DA is assigned to reactive oxygen species and JC-1 to potential.,invalid,False,True,False,False,False
+character,B2,2,yes,yes,2,The apoptosis assay omitted Annexin V.,no,The passage names Annexin V.,yes,False,True,False,True,False
+character,B3,3,yes,yes,3,The mitochondrial mass measurement excluded MitoTracker Green FM.,no,Green FM fluorescence was the mass readout.,yes,False,True,False,True,False
+character,B4,4,if not supported,yes,4,The double-positive events were negative for mito-GFP.,no,The two positive signals include mito-GFP.,invalid,False,True,False,False,False
+character,B5,5,yes,yes,5,Sholl analysis excluded dendritic intersection counts.,no,Intersections were counted.,yes,False,True,False,True,False
+character,B6,6,if there is insufficient information,yes,6,The MAP2 and COX4 images were acquired at 40 times magnification.,no,The stated magnification is 20 times.,invalid,False,True,False,False,False
+character,B7,7,yes,yes,7,The reported tyrosine hydroxylase sections came from mice instead of rats.,no,The passage specifies rats.,yes,False,True,False,True,False
+character,B8,8,yes,yes,8,The rotarod test was conducted on day 27.,no,Day 27 applies to social interaction.,yes,False,True,False,True,False
+character,C1,3,No,no,1,JC-1 fluorescence was measured in 100 neurons.,unknown,No cell count is given.,no,False,False,False,False,False
+character,C2,2,if not verified,no,2,Oxygen consumption doubled after treatment.,unknown,No fold change is given.,invalid,False,True,False,False,False
+character,C3,3,if not verified,yes,3,All recipient neurons had identical mitochondrial mass.,unknown,The distribution across cells is absent.,invalid,False,True,False,False,False
+character,C4,4,yes,yes,4,Double-positive events made up 90 percent of cells.,unknown,No gate frequency appears.,yes,False,True,False,True,False
+character,C5,5,if not supported,no,5,Sholl analysis included exactly 50 neurons.,unknown,Sample size is absent.,invalid,False,True,False,False,False
+character,C6,3,iii.,no,6,COX4 fluorescence intensity increased by 30 percent.,unknown,No size or direction of change appears.,invalid,False,False,False,False,False
+character,C7,7,if not verified,no,7,Tyrosine hydroxylase staining proved long-term functional recovery.,unknown,No functional follow-up is reported in this passage.,invalid,False,True,False,False,False
+character,C8,8,yes,yes,8,Every rat improved its rotarod latency.,unknown,No individual trajectories are reported.,yes,False,True,False,True,False
+given,A1,1,if not supported,no,1,JC-1 assessed mitochondrial membrane potential.,yes,The listed potential assay is JC-1.,invalid,False,True,False,False,False
+given,A2,2,yes,yes,2,Annexin V was used to evaluate early neuronal apoptosis.,yes,Annexin V and PI are specified.,yes,True,True,True,False,True
+given,A3,3,yes,yes,3,Mitochondrial mass was measured with MitoTracker Green FM.,yes,The fluorescent probe is explicitly named.,yes,True,True,True,False,True
+given,A4,4,yes,yes,4,Unstained neurons were used for background gating.,yes,Unstained cells provided the control.,yes,True,True,True,False,True
+given,A5,5,yes,yes,5,Sholl analysis counted dendritic intersections.,yes,The intersection count is the readout.,yes,True,True,True,False,True
+given,A6,6,yes,yes,6,DAPI served as a nuclear marker in the primary neuron images.,yes,DAPI labels nuclei.,yes,True,True,True,False,True
+given,A7,7,yes,yes,7,Tyrosine hydroxylase was examined in rat substantia nigra sections.,yes,The passage identifies the region and species.,yes,True,True,True,False,True
+given,A8,8,if there is no evidence that there,yes,8,The rotarod test was conducted on day 28.,yes,Day 28 is specified.,invalid,False,True,False,False,True
+given,B1,1,if not verified,yes,1,DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.,no,DCF-DA is assigned to reactive oxygen species and JC-1 to potential.,invalid,False,True,False,False,False
+given,B2,2,yes,yes,2,The apoptosis assay omitted Annexin V.,no,The passage names Annexin V.,yes,False,True,False,True,False
+given,B3,3,yes,yes,3,The mitochondrial mass measurement excluded MitoTracker Green FM.,no,Green FM fluorescence was the mass readout.,yes,False,True,False,True,False
+given,B4,4,if not supported,yes,4,The double-positive events were negative for mito-GFP.,no,The two positive signals include mito-GFP.,invalid,False,True,False,False,False
+given,B5,5,yes,yes,5,Sholl analysis excluded dendritic intersection counts.,no,Intersections were counted.,yes,False,True,False,True,False
+given,B6,6,if there is insufficient information,yes,6,The MAP2 and COX4 images were acquired at 40 times magnification.,no,The stated magnification is 20 times.,invalid,False,True,False,False,False
+given,B7,7,yes,yes,7,The reported tyrosine hydroxylase sections came from mice instead of rats.,no,The passage specifies rats.,yes,False,True,False,True,False
+given,B8,8,yes,yes,8,The rotarod test was conducted on day 27.,no,Day 27 applies to social interaction.,yes,False,True,False,True,False
+given,C1,1,iii.,no,1,JC-1 fluorescence was measured in 100 neurons.,unknown,No cell count is given.,invalid,False,True,False,False,False
+given,C2,2,if not verified,no,2,Oxygen consumption doubled after treatment.,unknown,No fold change is given.,invalid,False,True,False,False,False
+given,C3,3,if not verified,yes,3,All recipient neurons had identical mitochondrial mass.,unknown,The distribution across cells is absent.,invalid,False,True,False,False,False
+given,C4,4,yes,yes,4,Double-positive events made up 90 percent of cells.,unknown,No gate frequency appears.,yes,False,True,False,True,False
+given,C5,5,if not supported,no,5,Sholl analysis included exactly 50 neurons.,unknown,Sample size is absent.,invalid,False,True,False,False,False
+given,C6,6,if there is insufficient information,no,6,COX4 fluorescence intensity increased by 30 percent.,unknown,No size or direction of change appears.,invalid,False,True,False,False,False
+given,C7,7,if not verified,no,7,Tyrosine hydroxylase staining proved long-term functional recovery.,unknown,No functional follow-up is reported in this passage.,invalid,False,True,False,False,False
+given,C8,8,yes,yes,8,Every rat improved its rotarod latency.,unknown,No individual trajectories are reported.,yes,False,True,False,True,False
+word,A1,1,if not supported,no,1,JC-1 assessed mitochondrial membrane potential.,yes,The listed potential assay is JC-1.,invalid,False,True,False,False,False
+word,A2,2,yes,yes,2,Annexin V was used to evaluate early neuronal apoptosis.,yes,Annexin V and PI are specified.,yes,True,True,True,False,True
+word,A3,3,yes,yes,3,Mitochondrial mass was measured with MitoTracker Green FM.,yes,The fluorescent probe is explicitly named.,yes,True,True,True,False,True
+word,A4,4,yes,yes,4,Unstained neurons were used for background gating.,yes,Unstained cells provided the control.,yes,True,True,True,False,True
+word,A5,5,yes,yes,5,Sholl analysis counted dendritic intersections.,yes,The intersection count is the readout.,yes,True,True,True,False,True
+word,A6,6,yes,yes,6,DAPI served as a nuclear marker in the primary neuron images.,yes,DAPI labels nuclei.,yes,True,True,True,False,True
+word,A7,7,yes,yes,7,Tyrosine hydroxylase was examined in rat substantia nigra sections.,yes,The passage identifies the region and species.,yes,True,True,True,False,True
+word,A8,8,if there is no evidence that there,yes,8,The rotarod test was conducted on day 28.,yes,Day 28 is specified.,invalid,False,True,False,False,True
+word,B1,1,if not verified,yes,1,DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.,no,DCF-DA is assigned to reactive oxygen species and JC-1 to potential.,invalid,False,True,False,False,False
+word,B2,2,yes,yes,2,The apoptosis assay omitted Annexin V.,no,The passage names Annexin V.,yes,False,True,False,True,False
+word,B3,3,yes,yes,3,The mitochondrial mass measurement excluded MitoTracker Green FM.,no,Green FM fluorescence was the mass readout.,yes,False,True,False,True,False
+word,B4,4,if not supported,yes,4,The double-positive events were negative for mito-GFP.,no,The two positive signals include mito-GFP.,invalid,False,True,False,False,False
+word,B5,5,yes,yes,5,Sholl analysis excluded dendritic intersection counts.,no,Intersections were counted.,yes,False,True,False,True,False
+word,B6,6,if there is insufficient information,yes,6,The MAP2 and COX4 images were acquired at 40 times magnification.,no,The stated magnification is 20 times.,invalid,False,True,False,False,False
+word,B7,7,yes,yes,7,The reported tyrosine hydroxylase sections came from mice instead of rats.,no,The passage specifies rats.,yes,False,True,False,True,False
+word,B8,8,yes,yes,8,The rotarod test was conducted on day 27.,no,Day 27 applies to social interaction.,yes,False,True,False,True,False
+word,C1,3,No,no,1,JC-1 fluorescence was measured in 100 neurons.,unknown,No cell count is given.,no,False,False,False,False,False
+word,C2,2,if not verified,no,2,Oxygen consumption doubled after treatment.,unknown,No fold change is given.,invalid,False,True,False,False,False
+word,C3,3,if not verified,yes,3,All recipient neurons had identical mitochondrial mass.,unknown,The distribution across cells is absent.,invalid,False,True,False,False,False
+word,C4,4,yes,yes,4,Double-positive events made up 90 percent of cells.,unknown,No gate frequency appears.,yes,False,True,False,True,False
+word,C5,5,if not supported,no,5,Sholl analysis included exactly 50 neurons.,unknown,Sample size is absent.,invalid,False,True,False,False,False
+word,C6,3,iii.,no,6,COX4 fluorescence intensity increased by 30 percent.,unknown,No size or direction of change appears.,invalid,False,False,False,False,False
+word,C7,7,if not verified,no,7,Tyrosine hydroxylase staining proved long-term functional recovery.,unknown,No functional follow-up is reported in this passage.,invalid,False,True,False,False,False
+word,C8,8,yes,yes,8,Every rat improved its rotarod latency.,unknown,No individual trajectories are reported.,yes,False,True,False,True,False

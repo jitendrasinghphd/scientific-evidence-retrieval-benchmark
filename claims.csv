@@ -1,0 +1,25 @@
+id,figure,claim,reference,rationale
+A1,1,JC-1 assessed mitochondrial membrane potential.,yes,The listed potential assay is JC-1.
+B1,1,DCF-DA was used instead of JC-1 to assess mitochondrial membrane potential.,no,DCF-DA is assigned to reactive oxygen species and JC-1 to potential.
+C1,1,JC-1 fluorescence was measured in 100 neurons.,unknown,No cell count is given.
+A2,2,Annexin V was used to evaluate early neuronal apoptosis.,yes,Annexin V and PI are specified.
+B2,2,The apoptosis assay omitted Annexin V.,no,The passage names Annexin V.
+C2,2,Oxygen consumption doubled after treatment.,unknown,No fold change is given.
+A3,3,Mitochondrial mass was measured with MitoTracker Green FM.,yes,The fluorescent probe is explicitly named.
+B3,3,The mitochondrial mass measurement excluded MitoTracker Green FM.,no,Green FM fluorescence was the mass readout.
+C3,3,All recipient neurons had identical mitochondrial mass.,unknown,The distribution across cells is absent.
+A4,4,Unstained neurons were used for background gating.,yes,Unstained cells provided the control.
+B4,4,The double-positive events were negative for mito-GFP.,no,The two positive signals include mito-GFP.
+C4,4,Double-positive events made up 90 percent of cells.,unknown,No gate frequency appears.
+A5,5,Sholl analysis counted dendritic intersections.,yes,The intersection count is the readout.
+B5,5,Sholl analysis excluded dendritic intersection counts.,no,Intersections were counted.
+C5,5,Sholl analysis included exactly 50 neurons.,unknown,Sample size is absent.
+A6,6,DAPI served as a nuclear marker in the primary neuron images.,yes,DAPI labels nuclei.
+B6,6,The MAP2 and COX4 images were acquired at 40 times magnification.,no,The stated magnification is 20 times.
+C6,6,COX4 fluorescence intensity increased by 30 percent.,unknown,No size or direction of change appears.
+A7,7,Tyrosine hydroxylase was examined in rat substantia nigra sections.,yes,The passage identifies the region and species.
+B7,7,The reported tyrosine hydroxylase sections came from mice instead of rats.,no,The passage specifies rats.
+C7,7,Tyrosine hydroxylase staining proved long-term functional recovery.,unknown,No functional follow-up is reported in this passage.
+A8,8,The rotarod test was conducted on day 28.,yes,Day 28 is specified.
+B8,8,The rotarod test was conducted on day 27.,no,Day 27 applies to social interaction.
+C8,8,Every rat improved its rotarod latency.,unknown,No individual trajectories are reported.
