@@ -1,5 +1,17 @@
 # Scientific Evidence Retrieval Benchmark
 
+## Can a language model judge a claim once it finds the right figure?
+
+**Retrieval succeeded on 22 of 24 claims. FLAN-T5-small gave six correct verdicts.** Supplying the intended passage for every claim left that score unchanged. For example, the model accepted day 27 as the rotarod test date even though the passage specifies day 28.
+
+![Free and restricted model verdicts](verdicts.png)
+
+[Evaluation design and rubric](EVALUATION.md) · [Model responses](responses.csv) · [Error analysis](review.csv) · [Scoring code](verify.py) · [Tests](test_verify.py)
+
+This exploratory benchmark uses 24 AI-assisted test claims about eight figure summaries from my first-author iScience paper. The comparison uses one quantized model. The original lookup exercise below evaluates retrieval alone.
+
+## Original eight-question retrieval baseline
+
 **Can a retrieval system point to the right figure?**
 
 The baseline matched **seven of eight** questions and abstained on motor coordination. Figure 8 lists the rotarod test, but the query shares no terms with the indexed summary.
