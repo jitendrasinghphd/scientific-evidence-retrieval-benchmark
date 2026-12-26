@@ -8,7 +8,7 @@
 
 [Evaluation design and rubric](EVALUATION.md) · [Model responses](responses.csv) · [Error analysis](review.csv) · [Scoring code](verify.py) · [Tests](test_verify.py)
 
-This exploratory benchmark uses 24 AI-assisted test claims about eight figure summaries from my first-author iScience paper. The comparison uses one quantized model. The original lookup exercise below evaluates retrieval alone.
+This exploratory benchmark uses 24 test claims about eight figure summaries from my first-author iScience paper. The comparison uses one quantized model. The original lookup exercise below evaluates retrieval alone.
 
 ## Original eight-question retrieval baseline
 
@@ -46,4 +46,4 @@ The executed notebook uses the same analysis. Small numerical differences can oc
 
 ---
 
-[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio analysis of published material.
+[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · Portfolio analysis of published material.
