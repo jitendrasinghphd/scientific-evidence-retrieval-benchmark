@@ -8,7 +8,7 @@
 
 ## Study Data
 
-The eight short passages paraphrase figure legends from [Singh et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.118138), Figures 1–8. The 24 evaluation claims are AI-assisted test items constructed for this project. Each passage has one supported claim, one contradiction and one claim that the passage cannot resolve. The reference rationale concerns the supplied passage only. A deliberately incorrect claim is a test item, never a reported finding.
+The eight short passages paraphrase figure legends from [Singh et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.118138), Figures 1–8. The 24 claims were written for this benchmark. Each passage has one supported claim, one contradiction and one claim that the passage cannot resolve. The reference rationale concerns the supplied passage only. A deliberately incorrect claim is a test item, never a reported finding.
 
 ## Scoring rubric
 
